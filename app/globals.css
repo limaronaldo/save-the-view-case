@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Lato", sans-serif;
+
+  /* Paleta inspirada no Save The View - tons de azul marinho profundo com dourado */
+  --color-gold-400: #d4af5c;
+  --color-gold-500: #c5a059;
+  --color-gold-600: #b08d4b;
+
+  --color-navy-900: #0a1628;
+  --color-navy-800: #0f2140;
+  --color-navy-700: #162a4a;
+
+  --color-dark-900: #0d1117;
+  --color-dark-800: #161b22;
+
+  --color-cream-100: #faf9f6;
+  --color-cream-200: #f5f4f0;
+
+  /* Cores para gradientes do sunset */
+  --color-sunset-orange: #e8845f;
+  --color-sunset-pink: #d4728a;
+  --color-sunset-purple: #6b5b95;
+}
+
+@layer base {
+  body {
+    @apply bg-navy-900 text-cream-100 font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
+/* Custom Utilities */
+.text-gold {
+  color: var(--color-gold-500);
+}
+
+.bg-gold {
+  background-color: var(--color-gold-500);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, var(--color-gold-400), var(--color-gold-600));
+}
+
+.gradient-sunset {
+  background: linear-gradient(180deg,
+    var(--color-sunset-orange) 0%,
+    var(--color-sunset-pink) 40%,
+    var(--color-sunset-purple) 70%,
+    var(--color-navy-900) 100%
+  );
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-navy-900);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-500);
+  border-radius: 3px;
+}
+
+/* Print Styles */
+@media print {
+  @page {
+    size: landscape;
+    margin: 0;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background-color: var(--color-navy-900) !important;
+    min-width: 1024px;
+  }
+
+  * {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  main > div[style*="scaleX"] {
+    display: none !important;
+  }
+
+  main {
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  section {
+    height: 100vh !important;
+    width: 100vw !important;
+    page-break-after: always;
+    break-after: page;
+    display: block !important;
+    overflow: hidden !important;
+    position: relative !important;
+  }
+
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .lg\:h-full {
+    height: 100% !important;
+  }
+
+  .lg\:order-1 {
+    order: 1 !important;
+  }
+
+  .lg\:order-2 {
+    order: 2 !important;
+  }
+}
