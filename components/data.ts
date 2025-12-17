@@ -7,7 +7,7 @@ export const caseData = {
   },
 
   executive: {
-    title: "Executive Summary",
+    title: "Sumário Executivo",
     description:
       "O evento Save The View redefiniu o padrão de lançamentos imobiliários de luxo em São Paulo. Realizado em abril de 2025, o evento transformou a despedida de um edifício icônico na Avenida Nove de Julho em uma poderosa ferramenta de vendas para o Arbórea Vista Jardim Europa.",
     metrics: [
@@ -91,22 +91,22 @@ export const caseData = {
     {
       name: "MBRAS",
       role: "Curadoria e produção executiva",
-      logo: "https://img.mbras.com.br/site/logos/mbras-logo-header-light.png",
+      logo: "https://img.mbras.com.br/site/logos/mbras-logo-header-dark.png",
     },
     {
       name: "Benx Incorporadora",
       role: "Desenvolvimento imobiliário",
-      logo: "/benx-logo.png",
+      logo: "/logo-benx.png",
     },
     {
       name: "Lamborghini São Paulo",
       role: "Exposição automotiva e lifestyle",
-      logo: "/lamborghini-logo.png",
+      logo: "/LAMBO 2.png",
     },
     {
       name: "Bueno Netto",
       role: "Grupo incorporador",
-      logo: "/bueno-netto-logo.png",
+      logo: "/BUENO NETO 2.png",
     },
   ],
 
@@ -217,18 +217,18 @@ export const caseData = {
   testimonials: [
     {
       quote:
-        "O Save The View superou todas as expectativas. A combinação de experiência sensorial com apresentação comercial criou o ambiente perfeito para conversas de alto valor.",
-      author: "Executivo, Benx Incorporadora",
+        "Quando vi a vista do Arbórea pela primeira vez, entendi que era algo único. Não é só um apartamento de luxo — é acordar todos os dias com o Jardim Europa aos seus pés. Isso não tem preço.",
+      author: "Empresário do setor financeiro",
     },
     {
       quote:
-        "Nunca tinha visto um evento imobiliário com esse nível de sofisticação. A vista, a música, a gastronomia — tudo conspirou para criar uma noite mágica.",
-      author: "Convidado VIP",
+        "Já visitei dezenas de empreendimentos de alto padrão em São Paulo. O Arbórea Vista é diferente. A combinação da arquitetura do Jacobsen com aquela vista permanente para o verde... é incomparável.",
+      author: "Investidor Imobiliário",
     },
     {
       quote:
-        "A parceria com a MBRAS nos permitiu alcançar um público que dificilmente atingiríamos com marketing tradicional. O resultado em vendas fala por si.",
-      author: "Diretor Comercial, Parceiro",
+        "O que me conquistou foi saber que a vista nunca vai mudar. O Jardim Europa é tombado, então daqui a 20, 30 anos, vou continuar vendo o mesmo horizonte verde. Isso é raro demais em São Paulo.",
+      author: "Empresária e colecionadora de arte",
     },
   ],
 

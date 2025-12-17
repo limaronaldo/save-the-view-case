@@ -62,19 +62,19 @@ export default function ClosingSlide() {
           className="flex items-center gap-8 md:gap-12"
         >
           <img
-            src="https://img.mbras.com.br/site/logos/mbras-logo-header-light.png"
+            src="https://img.mbras.com.br/site/logos/mbras-logo-header-dark.png"
             alt="MBRAS"
             className="h-10 md:h-14 w-auto object-contain opacity-80"
           />
           <span className="text-gold-500/50 text-2xl">×</span>
           <img
-            src="/benx-logo.png"
+            src="/logo-benx.png"
             alt="Benx"
             className="h-8 md:h-12 w-auto object-contain brightness-0 invert opacity-80"
           />
           <span className="text-gold-500/50 text-2xl">×</span>
           <img
-            src="/lamborghini-logo.png"
+            src="/LAMBO 2.png"
             alt="Lamborghini"
             className="h-8 md:h-12 w-auto object-contain brightness-0 invert opacity-80"
           />

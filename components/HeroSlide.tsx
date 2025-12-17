@@ -28,7 +28,7 @@ export default function HeroSlide() {
           className="flex items-center gap-6 md:gap-10 mb-12"
         >
           <img
-            src="https://img.mbras.com.br/site/logos/mbras-logo-header-light.png"
+            src="https://img.mbras.com.br/site/logos/mbras-logo-header-dark.png"
             alt="MBRAS"
             className="h-8 md:h-12 object-contain opacity-80"
           />
