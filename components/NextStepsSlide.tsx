@@ -34,7 +34,7 @@ export default function NextStepsSlide() {
               transition={{ delay: 0.3, duration: 0.8 }}
               className="inline-flex items-center gap-3 bg-gradient-to-r from-gold-400 to-gold-600 text-navy-900 px-8 py-4 rounded-lg font-medium hover:from-gold-500 hover:to-gold-700 transition-all duration-300 cursor-pointer group"
             >
-              <a href="https://www.mbras.com.br/">Fale com a MBRAS</a>
+              <a href="https://www.mbras.com.br/" className="text-navy-900 no-underline">Fale com a MBRAS</a>
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </motion.div>
           </motion.div>
