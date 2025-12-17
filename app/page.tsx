@@ -5,6 +5,7 @@ import ExecutiveSummarySlide from "@/components/ExecutiveSummarySlide";
 import ResultsSlide from "@/components/ResultsSlide";
 import ChallengeSlide from "@/components/ChallengeSlide";
 import DevelopmentSlide from "@/components/DevelopmentSlide";
+import VistaCarouselSlide from "@/components/VistaCarouselSlide";
 import SolutionSlide from "@/components/SolutionSlide";
 import PartnersSlide from "@/components/PartnersSlide";
 import EventSlide from "@/components/EventSlide";
@@ -58,52 +59,57 @@ export default function Home() {
         <DevelopmentSlide />
       </section>
 
-      {/* Slide 6: Solution */}
+      {/* Slide 6: Vista Carousel */}
+      <section className="snap-start min-h-screen lg:h-screen">
+        <VistaCarouselSlide />
+      </section>
+
+      {/* Slide 7: Solution */}
       <section className="snap-start min-h-screen lg:h-screen">
         <SolutionSlide />
       </section>
 
-      {/* Slide 7: Partners */}
+      {/* Slide 8: Partners */}
       <section className="snap-start min-h-screen lg:h-screen">
         <PartnersSlide />
       </section>
 
-      {/* Slide 8: Event */}
+      {/* Slide 9: Event */}
       <section className="snap-start min-h-screen lg:h-screen">
         <EventSlide />
       </section>
 
-      {/* Slide 9: Journey */}
+      {/* Slide 10: Journey */}
       <section className="snap-start min-h-screen lg:h-screen">
         <JourneySlide />
       </section>
 
-      {/* Slide 10: Experience */}
+      {/* Slide 11: Experience */}
       <section className="snap-start min-h-screen lg:h-screen">
         <ExperienceSlide />
       </section>
 
-      {/* Slide 11: ROI */}
+      {/* Slide 12: ROI */}
       <section className="snap-start min-h-screen lg:h-screen">
         <ROISlide />
       </section>
 
-      {/* Slide 12: Differential */}
+      {/* Slide 13: Differential */}
       <section className="snap-start min-h-screen lg:h-screen">
         <DifferentialSlide />
       </section>
 
-      {/* Slide 13: Testimonials */}
+      {/* Slide 14: Testimonials */}
       <section className="snap-start min-h-screen lg:h-screen">
         <TestimonialsSlide />
       </section>
 
-      {/* Slide 14: Next Steps */}
+      {/* Slide 15: Next Steps */}
       <section className="snap-start min-h-screen lg:h-screen">
         <NextStepsSlide />
       </section>
 
-      {/* Slide 15: Closing */}
+      {/* Slide 16: Closing */}
       <section className="snap-start min-h-screen lg:h-screen">
         <ClosingSlide />
       </section>

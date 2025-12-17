@@ -23,7 +23,7 @@ export default function DevelopmentSlide() {
           <motion.div
             className="absolute inset-0 bg-cover bg-center"
             style={{
-              backgroundImage: `url('https://images.builderservices.io/s/cdn/v1.0/i/m?url=https%3A%2F%2Fstorage.googleapis.com%2Fproduction-hostgator-brasil-v1-0-1%2F411%2F1963411%2FgL4qMPkZ%2Fe9f2073c5cc34ebe92e13dbff947e9bd&methods=resize%2C1000%2C5000')`,
+              backgroundImage: `url('/arboreaqualidade.png')`,
             }}
             initial={{ scale: 1.1 }}
             whileInView={{ scale: 1 }}
